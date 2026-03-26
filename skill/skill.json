@@ -1,0 +1,31 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Micah",
+          "summary": "Routes voice queries to your OpenClaw assistant (Micah).",
+          "description": "Ask Micah anything. Your voice query is forwarded to your personal OpenClaw AI assistant and the response is spoken back to you.",
+          "examplePhrases": [
+            "Alexa, open Micah",
+            "Alexa, ask Micah what's on my calendar today",
+            "Alexa, ask Micah to set a reminder for 9 AM"
+          ],
+          "keywords": ["assistant", "ai", "personal", "openclaw"]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Say: Alexa, ask Micah [your question]",
+      "category": "PRODUCTIVITY_AND_UTILITIES",
+      "distributionCountries": ["US"]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sourceDir": "lambda"
+        }
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}
